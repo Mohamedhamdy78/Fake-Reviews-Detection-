@@ -1,0 +1,5 @@
+label_name,ends_with_punct,accuracy %,n reviews
+Fake (CG),False,95.0,2612
+Fake (CG),True,94.2,1429
+Genuine (OR),False,93.4,422
+Genuine (OR),True,95.4,3621
